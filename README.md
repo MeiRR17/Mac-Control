@@ -3,6 +3,7 @@
 מערכת מקומית, מודולרית וניתנת לשחזור לניהול macOS. הגרסה הראשונה היא בסיס עבודה לביקורת, לא התקנה אוטומטית על המחשב.
 
 - [תוכנית מלאה בעברית](docs/MASTER-PLAN.he.md)
+- [ארכיטקטורת מסכים דינמית](docs/DISPLAY-ARCHITECTURE.he.md)
 - [תפעול והתקנה](docs/OPERATIONS.he.md)
 - [תיעוד Wispr Flow](docs/WISPR.he.md)
 - [מטריצת יכולות וקבלה](docs/ACCEPTANCE.he.md)
